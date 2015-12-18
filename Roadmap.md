@@ -1,3 +1,8 @@
-With the v0.3.0 release done (2015-12-12), I consider the `couchdb` crate's API to be “mostly stable,” by which I mean I believe the API reflects good Rust practices and I'm not itching to change anything.
+The v0.3.0 release includes many breaking changes for the couchdb crate's API. The next release, v0.4.0, will include more breaking changes, though not as many as in v0.3.0. After v0.4.0, I expect to focus on covering more of the CouchDB server's API, which should entail only backwards-compatible changes.
 
-Now I'm interested in adding more support for the CouchDB API. You can see my current intentions by looking at this [bug report](https://github.com/couchdb-rs/couchdb/labels/couchdb%20api%20coverage).
+The rationale for including more breaking changes by way of v0.4.0 has to do with overusing the new path types in the v0.3.0 release, which leads to some awkwardness in covering additional CouchDB features. Technical details are described in [issue #15](https://github.com/couchdb-rs/couchdb/issues/15).
+
+Here are some bug reports for peeking at upcoming changes:
+
+* [Breaking changes to the crate API](https://github.com/couchdb-rs/couchdb/labels/api%20change)
+* [More coverage for the CouchDB API](https://github.com/couchdb-rs/couchdb/labels/couchdb%20api%20coverage)
